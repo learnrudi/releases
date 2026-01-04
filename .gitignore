@@ -1,0 +1,17 @@
+# Build artifacts - uploaded via GitHub Releases, not git
+*.dmg
+*.zip
+*.blockmap
+*.yml
+!README.md
+
+# Build directories
+mac/
+mac-arm64/
+
+# Debug
+builder-debug.yml
+
+# macOS
+.DS_Store
+.icon-icns/
