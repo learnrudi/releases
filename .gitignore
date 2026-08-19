@@ -11,6 +11,7 @@ mac-arm64/
 
 # Debug
 builder-debug.yml
+*.log
 
 # macOS
 .DS_Store
